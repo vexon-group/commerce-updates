@@ -1,8 +1,18 @@
 {
   "channel": "beta",
-  "generatedAt": "2026-12-08T10:48:41.942Z",
+  "generatedAt": "2026-12-08T12:30:32.930Z",
   "image": "ghcr.io/vexon-group/commerce",
   "versions": [
+    {
+      "version": "v1.12.0-beta.16",
+      "publishedAt": "2026-12-08T12:29:42.000Z",
+      "notesUrl": "https://commerce.vexon.co/releases/v1.12.0-beta.16",
+      "visual": true,
+      "destructiveMigration": false,
+      "dataMigrations": [],
+      "imageDigest": "sha256:394562617edb0b7ccc842c42740717fb22396ed1cfe012f1f7223a7123174c5d",
+      "commit": "fd034bfe3e9bf10f938e9ac0f92ca6f8b5612750"
+    },
     {
       "version": "v1.12.0-beta.15",
       "publishedAt": "2026-12-08T10:47:55.000Z",
