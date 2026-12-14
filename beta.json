@@ -54,16 +54,6 @@
       "commit": "949f09ae628ace04ec8605127ff5cea27d8d8f8d"
     },
     {
-      "version": "v1.11.2",
-      "publishedAt": "2026-12-09T03:14:23.000Z",
-      "notesUrl": "https://commerce.vexon.co/releases/v1.11.2",
-      "visual": false,
-      "destructiveMigration": false,
-      "dataMigrations": [],
-      "imageDigest": "sha256:cf049c4bf7e05348c846debec9bfa87a0fc10e775b66e362b909066123d81b36",
-      "commit": "8a85d895b06291f169d23e7a432826d83958de5b"
-    },
-    {
       "version": "v1.12.0-beta.19",
       "publishedAt": "2026-12-09T01:50:42.000Z",
       "notesUrl": "https://commerce.vexon.co/releases/v1.12.0-beta.19",
@@ -252,6 +242,16 @@
       "dataMigrations": [],
       "imageDigest": "sha256:e0b4cd3ed14eb1945ea6d0757ecaa64df48a3b564002ed320d9116625b7bc3ed",
       "commit": "f6f8c3f669c33a461e9a3528b1de3ac67a85a701"
+    },
+    {
+      "version": "v1.11.2",
+      "publishedAt": "2026-12-06T03:00:16.000Z",
+      "notesUrl": "https://commerce.vexon.co/releases/v1.11.2",
+      "visual": false,
+      "destructiveMigration": false,
+      "dataMigrations": [],
+      "imageDigest": "sha256:cf049c4bf7e05348c846debec9bfa87a0fc10e775b66e362b909066123d81b36",
+      "commit": "8a85d895b06291f169d23e7a432826d83958de5b"
     },
     {
       "version": "v1.11.1",
